@@ -57,7 +57,7 @@ def get_class_source(class_name: str) -> str:
 def search_method_by_name(method_name: str) -> str:
     """
    Searches for all methods matching the provided name.
-   Returns class and method pairs as string.
+    Returns class and method pairs as string.
     """
     return invoke_jadx("search_method_by_name", {"method_name": method_name})
 
@@ -161,6 +161,12 @@ def get_tools_resource() -> dict:
     except Exception as e:
         raise RuntimeError(f"Unexpected error: {str(e)}")
 
-if __name__ == "__main__":
+
+def main():
+    """Entry point for console script"""
     mcp.run(transport="stdio")
     print("Adapter started", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

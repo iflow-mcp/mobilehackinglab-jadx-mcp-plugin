@@ -1,0 +1,2 @@
+[console_scripts]
+jadx-mcp = fastmcp_adapter:main

@@ -1,0 +1,9 @@
+README.md
+fastmcp_adapter.py
+pyproject.toml
+iflow_mcp_mobilehackinglab_jadx_mcp_plugin.egg-info/PKG-INFO
+iflow_mcp_mobilehackinglab_jadx_mcp_plugin.egg-info/SOURCES.txt
+iflow_mcp_mobilehackinglab_jadx_mcp_plugin.egg-info/dependency_links.txt
+iflow_mcp_mobilehackinglab_jadx_mcp_plugin.egg-info/entry_points.txt
+iflow_mcp_mobilehackinglab_jadx_mcp_plugin.egg-info/requires.txt
+iflow_mcp_mobilehackinglab_jadx_mcp_plugin.egg-info/top_level.txt
